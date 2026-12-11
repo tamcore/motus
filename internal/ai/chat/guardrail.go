@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	openai "github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/packages/param"
+	openai "github.com/openai/openai-go/v4"
+	"github.com/openai/openai-go/v4/packages/param"
 )
 
 // refusalMessage is streamed verbatim when the guardrail classifies the
